@@ -1,0 +1,128 @@
+# depslib dependency file v1.0
+1797506928 source:e:\super_markt_project\supermarketrush\ahmed_datastructures\ds_test.cpp
+
+1797506928 source:e:\super_markt_project\supermarketrush\ahmed_datastructures\string.cpp
+
+1797503328 source:e:\super_markt_project\supermarketrush\esmail_transactions\consoleui.cpp
+
+1797506928 source:e:\super_markt_project\supermarketrush\esmail_transactions\statistics.cpp
+
+1797506928 source:e:\super_markt_project\supermarketrush\esmail_transactions\transaction.cpp
+
+1797506928 source:e:\super_markt_project\supermarketrush\esmail_transactions\transactionmanager.cpp
+
+1797503328 source:e:\super_markt_project\supermarketrush\eyad_engine\counter.cpp
+
+1797503328 source:e:\super_markt_project\supermarketrush\eyad_engine\simulator.cpp
+
+1797506928 source:e:\super_markt_project\supermarketrush\kareem_products\catalogue.cpp
+
+1797506928 source:e:\super_markt_project\supermarketrush\kareem_products\inventory.cpp
+
+1797506928 source:e:\super_markt_project\supermarketrush\kareem_products\product.cpp
+
+1797520574 source:e:\super_markt_project\supermarketrush\khattab_customers\customer.cpp
+	"Khattab_Customers/Customer.h"
+
+1797506928 source:e:\super_markt_project\supermarketrush\khattab_customers\escalation.cpp
+
+1797506928 source:e:\super_markt_project\supermarketrush\khattab_customers\linemanager.cpp
+
+1797536377 source:e:\super_markt_project\supermarketrush\shahin_events\event.cpp
+	"Shahin_Events/Event.h"
+
+1797503328 source:e:\super_markt_project\supermarketrush\shahin_events\loader.cpp
+
+1797536406 source:e:\super_markt_project\supermarketrush\shahin_events\outputwriter.cpp
+	"Shahin_Events/OutputWriter.h"
+	<fstream>
+	<iostream>
+
+1797536620 source:e:\super_markt_project\supermarketrush\main.cpp
+	"Shared/Config.h"
+	"Ahmed_DataStructures/Array.h"
+	"Eyad_Engine/Counter.h"
+	"Shahin_Events/EventList.h"
+	"Shahin_Events/Loader.h"
+	"Shahin_Events/OutputWriter.h"
+	<iostream>
+
+1797522807 e:\super_markt_project\supermarketrush\shared\config.h
+	"Eyad_Engine/CounterTypes.h"
+
+1797530452 e:\super_markt_project\supermarketrush\ahmed_datastructures\array.h
+
+1797505529 e:\super_markt_project\supermarketrush\ahmed_datastructures\node.h
+
+1797505559 e:\super_markt_project\supermarketrush\ahmed_datastructures\linkedlist.h
+	<iostream>
+	"Ahmed_DataStructures/Node.h"
+
+1797509351 e:\super_markt_project\supermarketrush\ahmed_datastructures\linkedqueue.h
+
+1797505800 e:\super_markt_project\supermarketrush\ahmed_datastructures\linkedstack.h
+
+1797506108 e:\super_markt_project\supermarketrush\ahmed_datastructures\comparator.h
+
+1797510190 e:\super_markt_project\supermarketrush\ahmed_datastructures\heapposition.h
+
+1797506462 e:\super_markt_project\supermarketrush\ahmed_datastructures\heap.h
+	"Ahmed_DataStructures/Comparator.h"
+	"Ahmed_DataStructures/HeapPosition.h"
+
+1797508256 e:\super_markt_project\supermarketrush\kareem_products\catalogueoperations.h
+	"Kareem_Products/Catalogue.h"
+	"Kareem_Products/OperationsLog.h"
+
+1797507785 e:\super_markt_project\supermarketrush\kareem_products\catalogue.h
+	"Kareem_Products/Product.h"
+
+1797507653 e:\super_markt_project\supermarketrush\kareem_products\product.h
+
+1797507950 e:\super_markt_project\supermarketrush\kareem_products\operationslog.h
+	<ostream>
+	"Kareem_Products/RecordQueue.h"
+
+1797508055 e:\super_markt_project\supermarketrush\kareem_products\recordqueue.h
+
+1797508176 e:\super_markt_project\supermarketrush\kareem_products\sorter.h
+	<ostream>
+	"Kareem_Products/Catalogue.h"
+	"Kareem_Products/RecordQueue.h"
+
+1797507834 e:\super_markt_project\supermarketrush\kareem_products\inventory.h
+	"Kareem_Products/Catalogue.h"
+
+1797520402 e:\super_markt_project\supermarketrush\khattab_customers\customer.h
+	"Khattab_Customers/CartLine.h"
+	"Ahmed_DataStructures/HeapPosition.h"
+
+1797520337 e:\super_markt_project\supermarketrush\khattab_customers\cartline.h
+
+1797520798 source:e:\super_markt_project\supermarketrush\khattab_customers\customerregistry.cpp
+	"Khattab_Customers/CustomerRegistry.h"
+
+1797520678 e:\super_markt_project\supermarketrush\khattab_customers\customerregistry.h
+	"Khattab_Customers/Customer.h"
+
+1797522340 e:\super_markt_project\supermarketrush\eyad_engine\countertypes.h
+
+1797530766 e:\super_markt_project\supermarketrush\eyad_engine\counter.h
+	"Eyad_Engine/CounterTypes.h"
+	"Ahmed_DataStructures/LinkedQueue.h"
+
+1797536491 e:\super_markt_project\supermarketrush\shahin_events\eventlist.h
+	"Shahin_Events/Event.h"
+
+1797536365 e:\super_markt_project\supermarketrush\shahin_events\event.h
+
+1797536512 e:\super_markt_project\supermarketrush\shahin_events\loader.h
+	"Shared/Config.h"
+	"Eyad_Engine/Counter.h"
+	"Ahmed_DataStructures/Array.h"
+	"Shahin_Events/EventList.h"
+	<string>
+
+1797536393 e:\super_markt_project\supermarketrush\shahin_events\outputwriter.h
+	<string>
+

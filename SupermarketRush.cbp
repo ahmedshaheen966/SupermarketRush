@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes" ?>
+<CodeBlocks_project_file>
+	<FileVersion major="1" minor="6" />
+	<Project>
+		<Option title="SupermarketRush" />
+		<Option pch_mode="2" />
+		<Option compiler="gcc" />
+		<Build>
+			<Target title="Debug">
+				<Option output="bin/Debug/SupermarketRush" prefix_auto="1" extension_auto="1" />
+				<Option object_output="obj/Debug/" />
+				<Option type="1" />
+				<Option compiler="gcc" />
+				<Compiler>
+					<Add option="-g" />
+				</Compiler>
+			</Target>
+			<Target title="Release">
+				<Option output="bin/Release/SupermarketRush" prefix_auto="1" extension_auto="1" />
+				<Option object_output="obj/Release/" />
+				<Option type="1" />
+				<Option compiler="gcc" />
+				<Compiler>
+					<Add option="-O2" />
+				</Compiler>
+				<Linker>
+					<Add option="-s" />
+				</Linker>
+			</Target>
+		</Build>
+		<Compiler>
+			<Add option="-Wall" />
+			<Add option="-std=c++17" />
+			<Add directory="." />
+		</Compiler>
+		<Unit filename="Ahmed_DataStructures/Array.h" />
+		<Unit filename="Ahmed_DataStructures/BST.h" />
+		<Unit filename="Ahmed_DataStructures/Comparator.h" />
+		<Unit filename="Ahmed_DataStructures/DS_Test.cpp" />
+		<Unit filename="Ahmed_DataStructures/DoublyLinkedQueue.h" />
+		<Unit filename="Ahmed_DataStructures/Heap.h" />
+		<Unit filename="Ahmed_DataStructures/HeapPosition.h" />
+		<Unit filename="Ahmed_DataStructures/LinkedList.h" />
+		<Unit filename="Ahmed_DataStructures/LinkedQueue.h" />
+		<Unit filename="Ahmed_DataStructures/LinkedStack.h" />
+		<Unit filename="Ahmed_DataStructures/Node.h" />
+		<Unit filename="Ahmed_DataStructures/PriorityQueue.h" />
+		<Unit filename="Ahmed_DataStructures/String.cpp" />
+		<Unit filename="Ahmed_DataStructures/String.h" />
+		<Unit filename="Esmail_Transactions/Cleanup.cpp" />
+		<Unit filename="Esmail_Transactions/Cleanup.h" />
+		<Unit filename="Esmail_Transactions/ConsoleUI.cpp" />
+		<Unit filename="Esmail_Transactions/ConsoleUI.h" />
+		<Unit filename="Esmail_Transactions/SimulationView.h" />
+		<Unit filename="Esmail_Transactions/Statistics.cpp" />
+		<Unit filename="Esmail_Transactions/Statistics.h" />
+		<Unit filename="Esmail_Transactions/Transaction.cpp" />
+		<Unit filename="Esmail_Transactions/Transaction.h" />
+		<Unit filename="Esmail_Transactions/TransactionManager.cpp" />
+		<Unit filename="Esmail_Transactions/TransactionManager.h" />
+		<Unit filename="Eyad_Engine/Counter.cpp" />
+		<Unit filename="Eyad_Engine/Counter.h" />
+		<Unit filename="Eyad_Engine/CounterTypes.h" />
+		<Unit filename="Eyad_Engine/Simulator.cpp" />
+		<Unit filename="Eyad_Engine/Simulator.h" />
+		<Unit filename="Kareem_Products/Catalogue.cpp" />
+		<Unit filename="Kareem_Products/Catalogue.h" />
+		<Unit filename="Kareem_Products/CatalogueOperations.h" />
+		<Unit filename="Kareem_Products/Inventory.cpp" />
+		<Unit filename="Kareem_Products/Inventory.h" />
+		<Unit filename="Kareem_Products/OperationsLog.h" />
+		<Unit filename="Kareem_Products/Product.cpp" />
+		<Unit filename="Kareem_Products/Product.h" />
+		<Unit filename="Kareem_Products/RecordQueue.h" />
+		<Unit filename="Kareem_Products/Sorter.h" />
+		<Unit filename="Khattab_Customers/CartLine.h" />
+		<Unit filename="Khattab_Customers/CheckoutQueues.h" />
+		<Unit filename="Khattab_Customers/CheckoutRouter.h" />
+		<Unit filename="Khattab_Customers/Customer.cpp" />
+		<Unit filename="Khattab_Customers/Customer.h" />
+		<Unit filename="Khattab_Customers/CustomerRegistry.cpp" />
+		<Unit filename="Khattab_Customers/CustomerRegistry.h" />
+		<Unit filename="Khattab_Customers/Escalation.cpp" />
+		<Unit filename="Khattab_Customers/Escalation.h" />
+		<Unit filename="Khattab_Customers/LineManager.cpp" />
+		<Unit filename="Khattab_Customers/LineManager.h" />
+		<Unit filename="Shahin_Events/Event.cpp" />
+		<Unit filename="Shahin_Events/Event.h" />
+		<Unit filename="Shahin_Events/EventList.h" />
+		<Unit filename="Shahin_Events/Events.h" />
+		<Unit filename="Shahin_Events/Loader.cpp" />
+		<Unit filename="Shahin_Events/Loader.h" />
+		<Unit filename="Shahin_Events/OutputWriter.cpp" />
+		<Unit filename="Shahin_Events/OutputWriter.h" />
+		<Unit filename="Shared/Common.h" />
+		<Unit filename="Shared/Config.h" />
+		<Unit filename="main.cpp" />
+		<Extensions>
+			<lib_finder disable_auto="1" />
+		</Extensions>
+	</Project>
+</CodeBlocks_project_file>
