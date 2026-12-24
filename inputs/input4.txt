@@ -1,0 +1,18 @@
+2 2 2 1 3
+E 1 0 0
+S 1 0 0
+50
+5
+101 Milk Dairy 25 40
+102 Bread Bakery 10 30
+103 Rice Grocery 60 15
+104 Eggs Dairy 5 100
+105 Juice Drinks 30 4
+7
+C E 1 1 1 104 10
+C E 2 2 1 104 8
+C E 2 3 1 104 1
+C E 2 4 1 101 3
+C E 3 5 1 102 1
+C E 3 6 1 104 2
+C E 4 7 1 104 5

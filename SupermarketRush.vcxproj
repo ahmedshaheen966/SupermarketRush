@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>{EAAA176C-AB2D-17FB-F40C-F0884E9189B3}</ProjectGuid>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <PlatformToolset>$(DefaultPlatformToolset)</PlatformToolset>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ItemDefinitionGroup>
+    <ClCompile>
+      <AdditionalIncludeDirectories>$(ProjectDir);%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <LanguageStandard>stdcpp17</LanguageStandard>
+      <WarningLevel>Level3</WarningLevel>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClInclude Include="Ahmed_DataStructures\Array.h" />
+    <ClInclude Include="Ahmed_DataStructures\Comparator.h" />
+    <ClInclude Include="Ahmed_DataStructures\Heap.h" />
+    <ClInclude Include="Ahmed_DataStructures\HeapPosition.h" />
+    <ClInclude Include="Ahmed_DataStructures\LinkedList.h" />
+    <ClInclude Include="Ahmed_DataStructures\LinkedQueue.h" />
+    <ClInclude Include="Ahmed_DataStructures\LinkedStack.h" />
+    <ClInclude Include="Ahmed_DataStructures\Node.h" />
+    <ClCompile Include="Eyad_Engine\Cleanup.cpp" />
+    <ClInclude Include="Eyad_Engine\Cleanup.h" />
+    <ClCompile Include="Eyad_Engine\ConsoleUI.cpp" />
+    <ClInclude Include="Eyad_Engine\ConsoleUI.h" />
+    <ClInclude Include="Eyad_Engine\SimulationView.h" />
+    <ClInclude Include="Kareem_Products\TransactionManager.h" />
+    <ClCompile Include="Eyad_Engine\Counter.cpp" />
+    <ClInclude Include="Eyad_Engine\Counter.h" />
+    <ClInclude Include="Eyad_Engine\CounterTypes.h" />
+    <ClCompile Include="Eyad_Engine\Simulator.cpp" />
+    <ClInclude Include="Eyad_Engine\Simulator.h" />
+    <ClInclude Include="Kareem_Products\Catalogue.h" />
+    <ClInclude Include="Kareem_Products\CatalogueOperations.h" />
+    <ClInclude Include="Kareem_Products\Inventory.h" />
+    <ClInclude Include="Kareem_Products\OperationsLog.h" />
+    <ClInclude Include="Kareem_Products\Product.h" />
+    <ClInclude Include="Kareem_Products\RecordQueue.h" />
+    <ClInclude Include="Kareem_Products\Sorter.h" />
+    <ClInclude Include="Khattab_Customers\CartLine.h" />
+    <ClInclude Include="Khattab_Customers\CheckoutQueues.h" />
+    <ClInclude Include="Khattab_Customers\CheckoutRouter.h" />
+    <ClCompile Include="Khattab_Customers\Customer.cpp" />
+    <ClInclude Include="Khattab_Customers\Customer.h" />
+    <ClCompile Include="Khattab_Customers\CustomerRegistry.cpp" />
+    <ClInclude Include="Khattab_Customers\CustomerRegistry.h" />
+    <ClCompile Include="Shahin_Events\Event.cpp" />
+    <ClInclude Include="Shahin_Events\Event.h" />
+    <ClInclude Include="Shahin_Events\EventList.h" />
+    <ClInclude Include="Shahin_Events\Events.h" />
+    <ClCompile Include="Shahin_Events\Loader.cpp" />
+    <ClInclude Include="Shahin_Events\Loader.h" />
+    <ClCompile Include="Shahin_Events\OutputWriter.cpp" />
+    <ClInclude Include="Shahin_Events\OutputWriter.h" />
+    <ClInclude Include="Shared\Config.h" />
+    <ClInclude Include="Shared\DistanceTable.h" />
+    <ClCompile Include="main.cpp" />
+    <ClInclude Include="Shahin_Events\SimContext.h" />
+    <ClCompile Include="Shahin_Events\Events.cpp" />
+    <ClInclude Include="Kareem_Products\Statistics.h" />
+    <ClCompile Include="Kareem_Products\Statistics.cpp" />
+    <None Include="inputs\input1.txt" />
+    <None Include="inputs\input2.txt" />
+    <None Include="inputs\input3.txt" />
+    <None Include="inputs\input4.txt" />
+    <None Include="inputs\input5.txt" />
+    <None Include="inputs\input6.txt" />
+    <None Include="inputs\input7.txt" />
+    <None Include="inputs\input8.txt" />
+    <None Include="inputs\input9.txt" />
+    <None Include="inputs\input10.txt" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+</Project>

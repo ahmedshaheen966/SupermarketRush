@@ -1,0 +1,17 @@
+FT ID CT WT ST ITEMS TOTAL STATUS
+10 2 3 0 7 1 60 UNDONE
+12 1 2 0 10 2 50 UNDONE
+--- Operations Log ---
+[t=1] UNDO -> REJECTED (history is empty)
+[t=30] UNDO T2 (customer 1) -> OK
+[t=31] UNDO T1 (customer 2) -> OK
+[t=32] UNDO -> REJECTED (history is empty)
+--- Statistics ---
+Customers: 2 [Express: 0, Regular: 2]
+Served: 2, Unserved: 0, Left: 0
+Counters: 2 [Express: 1, Standard: 1]
+Avg Wait = 0.00, Avg Service = 8.50
+Auto-escalated: 0 (0.0% of Regular)
+Transactions: 2, Undone: 2, Revenue: 0
+Rejected units: 0
+Out of stock: none

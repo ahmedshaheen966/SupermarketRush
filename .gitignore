@@ -1,0 +1,21 @@
+# Build outputs
+bin/
+obj/
+*.exe
+*.o
+*.obj
+*.pdb
+*.ilk
+*.suo
+*.user
+*.depend
+*.layout
+
+# Visual Studio
+.vs/
+x64/
+Debug/
+Release/
+
+# Code::Blocks
+*.cbTemp

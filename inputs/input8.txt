@@ -1,0 +1,32 @@
+2 2 4 1 2
+E 1 10 2
+S 1 10 3
+15
+5
+101 Milk Dairy 25 40
+102 Bread Bakery 10 30
+103 Rice Grocery 60 15
+104 Eggs Dairy 5 100
+105 Juice Drinks 30 4
+21
+A 1 101 Cheese Dairy 45 20
+A 2 106 Cheese Dairy 0 20
+A 2 107 Tea Grocery 15 -1
+A 3 106 Cheese Dairy 45 20
+D 4 999
+D 4 103
+M 5 102 12 -3
+M 5 999 5 5
+M 6 102 12 50
+R 7 999 5
+R 7 104 20
+F 8 101
+F 8 103
+G 9 Cheese
+G 9 Honey
+C R 10 1 2 103 1 106 2
+D 11 106
+Z 30
+O 31 S D
+O 31 P D
+O 32 S A

@@ -1,0 +1,16 @@
+FT ID CT WT ST ITEMS TOTAL STATUS
+13 1 1 0 12 3 75 OK
+13 4 4 0 9 3 90 OK
+21 5 5 8 8 1 30 OK
+23 6 7 6 10 4 100 OK
+--- Operations Log ---
+[t=6] RESTOCK 101 +10 -> OK (stock 10)
+--- Statistics ---
+Customers: 6 [Express: 1, Regular: 5]
+Served: 4, Unserved: 2, Left: 0
+Counters: 2 [Express: 1, Standard: 1]
+Avg Wait = 3.50, Avg Service = 9.75
+Auto-escalated: 0 (0.0% of Regular)
+Transactions: 4, Undone: 0, Revenue: 295
+Rejected units: 9
+Out of stock: 102 Bread, 105 Juice
