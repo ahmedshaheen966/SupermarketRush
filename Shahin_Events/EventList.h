@@ -1,76 +1,56 @@
 #ifndef EVENT_LIST_H
 #define EVENT_LIST_H
 
+#include "Ahmed_DataStructures/LinkedQueue.h"
 #include "Shahin_Events/Event.h"
 
 class EventList {
 private:
-    struct Node {
-        Event* data;
-        Node*  next;
-        Node(Event* e) : data(e), next(nullptr) {}
-    };
-
-    Node* head;
-    Node* tail;
-    int   count;
+    LinkedQueue<Event*> events;
 
     EventList(const EventList&) = delete;
     EventList& operator=(const EventList&) = delete;
 
 public:
-    EventList() : head(nullptr), tail(nullptr), count(0) {}
+    EventList() = default;
 
     ~EventList() {
         destroyAll();
     }
 
     bool isEmpty() const {
-        return head == nullptr;
+        return events.isEmpty();
     }
 
     int size() const {
-        return count;
+        return events.size();
     }
 
     void enqueue(Event* e) {
         if (!e) return;
-        Node* n = new Node(e);
-        if (!tail) {
-            head = tail = n;
-        } else {
-            tail->next = n;
-            tail = n;
-        }
-        ++count;
+        events.enqueue(e);
     }
 
     int nextTimestamp() const {
-        return head ? head->data->getTimestamp() : -1;
+        Event* event = nullptr;
+        if (!events.front(event)) return -1;
+        return event->getTimestamp();
     }
 
     Event* dequeue() {
-        if (!head) return nullptr;
-        Node* old = head;
-        Event* e = old->data;
-        head = head->next;
-        if (!head) tail = nullptr;
-        delete old;
-        --count;
-        return e;
+        Event* event = nullptr;
+        events.dequeue(event);
+        return event;
     }
 
     int destroyAll() {
         int deleted = 0;
-        while (head) {
-            Node* old = head;
-            head = head->next;
-            delete old->data;
-            delete old;
+        while (!events.isEmpty()) {
+            Event* event = nullptr;
+            events.dequeue(event);
+            delete event;
             ++deleted;
         }
-        tail = nullptr;
-        count = 0;
         return deleted;
     }
 };
